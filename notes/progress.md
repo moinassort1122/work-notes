@@ -420,3 +420,4 @@
 - 2026-11-25 16:58 — Fix a small layout overlap
 - 2026-11-25 18:08 — Clarify form helper text
 - 2026-11-30 10:50 — Note today's progress
+- 2026-11-30 11:48 — Improve loading state copy
