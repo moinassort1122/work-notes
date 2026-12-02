@@ -422,3 +422,4 @@
 - 2026-11-30 10:50 — Note today's progress
 - 2026-11-30 11:48 — Improve loading state copy
 - 2026-11-30 14:31 — Refine the main screen copy
+- 2026-12-02 09:24 — Update project notes
