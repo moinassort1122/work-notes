@@ -425,3 +425,4 @@
 - 2026-12-02 09:24 — Update project notes
 - 2026-12-11 10:23 — Adjust spacing in the layout
 - 2026-12-11 11:36 — Clarify the error text
+- 2026-12-14 11:12 — Update the status labels
